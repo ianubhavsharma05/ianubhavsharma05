@@ -1,14 +1,6 @@
 🌐 **Main Portfolio:** [sgtanubhav.netlify.app](https://sgtanubhav.netlify.app/)
 
 <div align="center">
-  <a href="https://ianubhavsharma05.github.io/ianubhavsharma05/">
-    <img src="assets/profile-animation.svg" width="100%" alt="Animated brown cinematic portfolio preview — click to open the interactive portfolio" />
-  </a>
-  <br/>
-  <a href="https://ianubhavsharma05.github.io/ianubhavsharma05/"><b>OPEN THE INTERACTIVE CINEMATIC PORTFOLIO ↗</b></a>
-</div>
-
-<div align="center">
   <img src="https://raw.githubusercontent.com/neurosharma05-coder/neurosharma05-coder/main/assets/profile-banner-2.webp" width="100%" alt="Anubhav Sharma profile banner" />
 </div>
 
