@@ -1,114 +1,118 @@
 <div align="center">
 
-<a href="https://youtu.be/AbtpZvC8aT4?si=U1-8XhtAVb7wKv-S">
-  <img src="https://img.youtube.com/vi/AbtpZvC8aT4/maxresdefault.jpg" alt="A war against yourself" width="600" />
-</a>
+<img src="https://capsule-render.vercel.app/api?type=waving&color=0:11001C,50:3B1764,100:8B5CF6&height=190&section=header&text=ANUBHAV%20SHARMA&fontSize=42&fontColor=FFFFFF&fontAlignY=38&desc=Cybersecurity%20%7C%20AI%20Engineering%20%7C%20Cloud&descAlignY=60&descSize=16" width="100%" />
 
-<br/>
+[![Typing SVG](https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=600&size=21&duration=2800&pause=900&color=B388FF&center=true&vCenter=true&width=850&lines=Cybersecurity+%26+GRC;AI+%2F+ML+Systems+Builder;Cloud+%26+Application+Security;Turning+complex+problems+into+working+systems)](https://git.io/typing-svg)
 
-<!-- Animated Header -->
-<a href="https://git.io/typing-svg">
-  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=28&pause=1000&color=3B82F6&center=true&vCenter=true&width=600&lines=Ayo!+Anubhav+this+Side+%F0%9F%91%8B%3BEthical+Hacker%3B2x+faster+MVP+Delivery" alt="Typing SVG" />
-</a>
-
-<br/>
-
-*CSE (AI) undergraduate focused on Deployment, Cloud Computing, Agentic AI, and Cyber Security.*
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-Anubhav%20Sharma-11001C?style=for-the-badge&logo=linkedin&logoColor=B388FF)](https://www.linkedin.com/in/sgtanubhav)
+[![GitHub](https://img.shields.io/badge/GitHub-ianubhavsharma05-11001C?style=for-the-badge&logo=github&logoColor=B388FF)](https://github.com/ianubhavsharma05)
+[![Profile Views](https://komarev.com/ghpvc/?username=ianubhavsharma05&label=PROFILE+VIEWS&color=5B2A86&style=for-the-badge)](https://github.com/neurosharma05-coder)
 
 </div>
 
 ---
 
-### 🚀 About Me
+### ◈ About
 
-B.Tech (2nd Year) Computer Science and Engineering (AI) student and Cybersecurity (GRC) practitioner with experience in healthcare and cybersecurity projects through hackathons and personal projects. Skilled in Ethical Hacking, Web Security, Google Cloud, Data Privacy (Privacy by Design and Privacy Principles), Docker, and Python, with a focus on building secure and practical solutions.
+B.Tech Computer Science (AI) student working across **Cybersecurity, Governance Risk & Compliance (GRC), AI engineering, and cloud-native application development**.
 
-- 📫 **Contact:** [ianubhavsharma05@gmail.com](mailto:ianubhavsharma05@gmail.com)
-- 🔗 **LinkedIn:** [Anubhav Sharma](https://linkedin.com/in/sgtanubhav)
+I enjoy engineering systems where security, data, and intelligent automation meet — from digital-evidence correlation and document intelligence to AI-driven analysis workflows.
 
----
-
-### 🏆 Achievements
-
-- 🥇 **Aavishkar 5.0 Winner (2026):** Placed 1st out of 150+ teams by building an AI-driven early dementia detection system.
-- 🌟 **Top 60 Hacknovate 7.0 (2026):** Placed Top 60 out of 1200+ teams and working on an AIML-based Deepfake Detection System.
-- 🤺 **AMD-Ryzen Slingshot (2026):**  Selected for AMD-Slingshot Ideathon Top 200 out of 10,000+ teams.
-- 🎟️ **MLH-Major League Hacking:**    Participated for MLH-HexaFalls At JIS UNIVERSITY KOLKATA Top 500 out of 3,000+ teams.
-- ✈️ **HALXIITINDORE , ISRO:** Participated for National Level Hackathon At ISRO as well as HAL.
----
-
-### 💻 Tech Stack & Tools
-
-- 📝 **Languages:** Python, JavaScript, TypeScript
-  <br/>
-  <a href="https://skillicons.dev"><img src="https://skillicons.dev/icons?i=python,js,ts" /></a>
-
-- 🎨 **Frontend:** React, Vite, Tailwind CSS
-  <br/>
-  <a href="https://skillicons.dev"><img src="https://skillicons.dev/icons?i=react,vite,tailwind" /></a>
-
-- ⚙️ **Backend:** FastAPI, Node.js
-  <br/>
-  <a href="https://skillicons.dev"><img src="https://skillicons.dev/icons?i=fastapi,nodejs" /></a>
-
-- 🤖 **Machine Learning:** PyTorch, Scikit-learn, TensorFlow
-  <br/>
-  <a href="https://skillicons.dev"><img src="https://skillicons.dev/icons?i=pytorch,scikitlearn,tensorflow" /></a>
-
-- ☁️ **Cloud, DevOps & Tooling:** Docker, PostgreSQL, Supabase, Linux, Git
-  <br/>
-  <a href="https://skillicons.dev"><img src="https://skillicons.dev/icons?i=docker,postgres,supabase,git" /></a>
-
-- 🔐 **Cyber Security:** Burp Suite Professional, bWAPP, DVWA, SQLmap
+- **Security:** Web security, security fundamentals, privacy by design, DPDP Act, NIST CSF
+- **AI & Data:** Applied ML, computer vision, NLP, knowledge graphs, agentic AI
+- **Engineering:** Python, FastAPI, React, Next.js, PostgreSQL, Docker
+- **Approach:** Evidence-led engineering, measurable evaluation, traceability, and human oversight
 
 ---
 
-### 🌟 Featured Projects
+### ◈ Selected Projects
 
-#### 🧠 Stealth Healthcare AI Platform
-> **Advanced Multimodal AI diagnostic platform.**
-- **Stack:** React, FastAPI, PyTorch, Supabase
-- **Impact:** Developed an end-to-end platform utilizing state-of-the-art computer vision and machine learning for predictive healthcare analytics.
-- ![Status](https://img.shields.io/badge/Status-Under%20Development-orange?style=flat-square) ![Focus](https://img.shields.io/badge/Focus-HealthTech-blue?style=flat-square)
+| Project | Focus | Stack |
+| :--- | :--- | :--- |
+| **[TraceGraph](https://github.com/neurosharma05-coder/TraceGraph)** | Digital-forensics evidence correlation and graph-based reconstruction | Python, FastAPI, Graph ML, Next.js, Neo4j |
+| **[DocExpert / THERMORA](https://github.com/neurosharma05-coder/repo_Frontend)** | Document intelligence, evidence review, and verification workflows | React, FastAPI, PostgreSQL, Redis, Docker |
+| **[NeuroLab](https://github.com/neurosharma05-coder/Neuro)** | Multimodal AI research for cognitive-health screening | Python, ML, Computer Vision |
+| **[Agent-Gaurd](https://github.com/neurosharma05-coder/Agent-Gaurd)** | Agent security and cryptographic intent verification | Python, Security Engineering |
+| **[Heatwave Early Warning API](https://github.com/neurosharma05-coder/DevX-Anubhav)** | Heat-risk screening and early-warning API | Python, FastAPI |
 
-#### 🛡️ AI Security & Analysis Engine
-> **Automated Security Intelligence Platform.**
-- **Stack:** React, Python, PostgreSQL, Docker
-- **Impact:** Engineered a highly scalable system for automated binary analysis and vulnerability detection using advanced machine learning pipelines.
-- ![Focus](https://img.shields.io/badge/Focus-Cybersecurity-red?style=flat-square)
-
-#### 🥗 Contextual AI Engine
-> **Behavioral intelligence and computer vision application.**
-- **Stack:** React, Tailwind, FastAPI, PyTorch
-- **Impact:** Built a real-time, context-aware analysis engine that processes complex unstructured data into actionable user insights. 
-- ![AI](https://img.shields.io/badge/Vision-PyTorch-EE4C2C?style=flat-square)
-
-#### 🔍 Secure Data Infrastructure
-> **Secure, compliant data processing platform.**
-- **Stack:** Vite, OpenCV, FFmpeg, Cloud Infrastructure
-- **Impact:** Deployed a highly secure, end-to-end infrastructure with strict cryptographic chain-of-custody compliance for sensitive data processing.
-- ![Focus](https://img.shields.io/badge/Focus-Data%20Compliance-blueviolet?style=flat-square)
+> Project descriptions summarize repository goals; model performance and production readiness should be evaluated from the implementation and reproducible tests.
 
 ---
 
-### 📈 GitHub Analytics
+### ◈ Tech Stack
+
+**Languages**
+
+![Python](https://img.shields.io/badge/Python-11001C?style=for-the-badge&logo=python&logoColor=B388FF)
+![C++](https://img.shields.io/badge/C%2B%2B-11001C?style=for-the-badge&logo=cplusplus&logoColor=B388FF)
+![TypeScript](https://img.shields.io/badge/TypeScript-11001C?style=for-the-badge&logo=typescript&logoColor=B388FF)
+![JavaScript](https://img.shields.io/badge/JavaScript-11001C?style=for-the-badge&logo=javascript&logoColor=B388FF)
+
+**AI, Backend & Data**
+
+![FastAPI](https://img.shields.io/badge/FastAPI-11001C?style=for-the-badge&logo=fastapi&logoColor=B388FF)
+![PyTorch](https://img.shields.io/badge/PyTorch-11001C?style=for-the-badge&logo=pytorch&logoColor=B388FF)
+![OpenCV](https://img.shields.io/badge/OpenCV-11001C?style=for-the-badge&logo=opencv&logoColor=B388FF)
+![PostgreSQL](https://img.shields.io/badge/PostgreSQL-11001C?style=for-the-badge&logo=postgresql&logoColor=B388FF)
+![Redis](https://img.shields.io/badge/Redis-11001C?style=for-the-badge&logo=redis&logoColor=B388FF)
+![Neo4j](https://img.shields.io/badge/Neo4j-11001C?style=for-the-badge&logo=neo4j&logoColor=B388FF)
+
+**Frontend, Cloud & Tooling**
+
+![React](https://img.shields.io/badge/React-11001C?style=for-the-badge&logo=react&logoColor=B388FF)
+![Next.js](https://img.shields.io/badge/Next.js-11001C?style=for-the-badge&logo=nextdotjs&logoColor=B388FF)
+![Docker](https://img.shields.io/badge/Docker-11001C?style=for-the-badge&logo=docker&logoColor=B388FF)
+![AWS](https://img.shields.io/badge/AWS-11001C?style=for-the-badge&logo=amazonaws&logoColor=B388FF)
+![Google Cloud](https://img.shields.io/badge/Google_Cloud-11001C?style=for-the-badge&logo=googlecloud&logoColor=B388FF)
+![Git](https://img.shields.io/badge/Git-11001C?style=for-the-badge&logo=git&logoColor=B388FF)
+
+---
+
+### ◈ Achievements
+
+| Recognition | Result |
+| :--- | :--- |
+| **Aavishkar 5.0 (2026)** | Winner — 1st place among 150+ teams; AI-based early dementia detection |
+| **Hacknovate 7.0** | Top 60 among 1,200+ teams |
+| **WEBCRAFT 5.0** | Winner |
+| **Hackathon Track Record** | 3× Hackathon Finalist |
+
+---
+
+### ◈ Research
+
+**TRACE — GNN-Based Time-Trust Knowledge Graph Framework**
+
+Research direction: correlating heterogeneous digital evidence through temporal and trust-aware graph representations to support explainable investigative workflows.
+
+[![Zenodo](https://img.shields.io/badge/Zenodo-Research%20Publication-11001C?style=for-the-badge&logo=zenodo&logoColor=B388FF)](https://doi.org/10.5281/zenodo.24435343)
+
+---
+
+### ◈ GitHub Analytics
 
 <div align="center">
-  <img height="180em" src="https://github-readme-stats.vercel.app/api?username=ianubhavsharma05&show_icons=true&theme=radical&include_all_commits=true&count_private=true&hide_border=true"/>
-</div>
-<div align="center">
-  <img src="https://github-readme-streak-stats.herokuapp.com/?user=ianubhavsharma05&theme=radical&hide_border=true" alt="GitHub Streak" />
-</div>
 
----
+<img height="165" src="https://github-readme-stats.vercel.app/api?username=ianubhavsharma05&show_icons=true&hide_border=true&bg_color=11001C&title_color=B388FF&icon_color=B388FF&text_color=EDE7F6&rank_icon=github" alt="GitHub statistics" />
 
-### 📊 Contribution Graph
+[![GitHub Streak](https://github-readme-streak-stats.herokuapp.com?user=ianubhavsharma05&theme=midnight-purple&hide_border=true&background=11001C&ring=B388FF&fire=B388FF&currStreakLabel=EDE7F6)](https://git.io/streak-stats)
 
-<div align="center">
-  <img src="https://ghchart.rshah.org/3B82F6/ianubhavsharma05" width="100%" alt="GitHub contribution graph" />
 </div>
 
 ---
+
+### ◈ Contribution Graph
+
 <div align="center">
-  <i>"See Beyonds Binaries"</i>
+  <img src="https://ghchart.rshah.org/8B5CF6/ianubhavsharma05" width="100%" alt="GitHub contribution graph" />
+</div>
+
+---
+
+<div align="center">
+
+**Build securely. Validate with evidence. Improve continuously.**
+
+<sub>Open to meaningful collaborations in cybersecurity, AI engineering, and applied research.</sub>
+
 </div>
