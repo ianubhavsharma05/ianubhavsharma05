@@ -14,14 +14,14 @@
   <tr>
     <td align="center" bgcolor="#805334">
       <b><font color="#FFFFFF">4× HACKATHON FINALIST</font></b><br/>
-      <font color="#FFFFFF">Threat Detection • Full Stack Dev • Async/REST/gRPC • Microservices<br/>Agentic AI &amp; RAG (LangGraph, pgvector, BGE) • ML-OCR/ELA/OpenCV<br/>PII Privacy • VAPT (ZAP) • Docker • CI/CD • Jenkins • Gitleaks</font>
+      <font color="#FFFFFF">13+ Projects • 12+ Hackathons • Research Author<br/>Cybersecurity • AI Engineering • Digital Forensics • Cloud-Native Systems<br/>Agentic AI • Computer Vision • Intelligent Automation</font>
     </td>
   </tr>
 </table>
 
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-Anubhav%20Sharma-1C120D?style=for-the-badge&logo=linkedin&logoColor=D5A477)](https://www.linkedin.com/in/sgtanubhav)
 [![GitHub](https://img.shields.io/badge/GitHub-ianubhavsharma05-1C120D?style=for-the-badge&logo=github&logoColor=D5A477)](https://github.com/ianubhavsharma05)
-[![Profile Views](https://komarev.com/ghpvc/?username=ianubhavsharma05&label=PROFILE+VIEWS&color=805334&style=for-the-badge)](https://github.com/neurosharma05-coder)
+[![Profile Views](https://komarev.com/ghpvc/?username=ianubhavsharma05&label=PROFILE+VIEWS&color=805334&style=for-the-badge)](https://github.com/ianubhavsharma05)
 
 </div>
 
@@ -29,34 +29,64 @@
 
 ### ◈ About
 
-B.Tech Computer Science (AI) student working across **Cybersecurity, Governance Risk & Compliance (GRC), AI engineering, and cloud-native application development**. A **4× Hackathon Finalist** with hands-on interests in threat detection, full-stack development, distributed systems, and secure AI.
+Hi, I'm **Anubhav Sharma**, a B.Tech Computer Science (AI) student, research author, developer, and engineer. I have worked across **13+ projects** and participated in **12+ hackathons**, with **4× hackathon finalist** recognitions.
 
-I enjoy engineering systems where security, data, and intelligent automation meet — from digital-evidence correlation and document intelligence to AI-driven analysis workflows.
+My work spans **Cybersecurity, AI Engineering, Digital Forensics, Computer Vision, Intelligent Automation, and Cloud-Native Systems**. I focus on building practical systems that combine secure engineering, intelligent analysis, evidence traceability, and human oversight.
 
-- **Security:** Web security, security fundamentals, privacy by design, DPDP Act, NIST CSF
-- **AI & Data:** Applied ML, computer vision, NLP, knowledge graphs, agentic AI
-- **Engineering:** Python, FastAPI, React, Next.js, PostgreSQL, Docker
+- **Security:** Application security, threat detection, security assessment, privacy by design, DPDP Act, and NIST CSF
+- **AI & Data:** Applied ML, computer vision, NLP, knowledge graphs, and agentic AI
+- **Engineering:** Python, FastAPI, React, Next.js, PostgreSQL, Docker, and distributed systems
 - **Approach:** Evidence-led engineering, measurable evaluation, traceability, and human oversight
-- **Systems:** Async APIs, REST/gRPC, microservices, and distributed service communication
-- **Security engineering:** Threat detection, VAPT with OWASP ZAP, PII privacy, and secure development
+
+---
+
+### ◈ Startup Initiatives & Platforms
+
+| Initiative / Platform | Overview |
+| :--- | :--- |
+| **SAMRAKSHAN** | My disaster-response initiative focused on intelligent drone systems for aerial assistance and emergency payload delivery. |
+| **VegaForge** | Founded by me, VegaForge is a software-defined heterogeneous AI runtime designed to make local AI model training more accessible under memory constraints. |
+| **TraceGraph** | A digital-forensics framework using Graph Neural Networks, temporal and trust-aware evidence correlation, and multi-source analysis to support digital investigation and scenario reconstruction. |
+| **DocExpert / THERMORA** | A document scrutiny, intelligence, and verification platform that helps institutions examine submissions, identify inconsistencies, and support transparent, evidence-backed regulatory decisions. |
 
 ---
 
 ### ◈ Selected Projects
 
-| Project | Focus | Stack |
-| :--- | :--- | :--- |
-| **[TraceGraph](https://github.com/neurosharma05-coder/TraceGraph)** | Digital-forensics evidence correlation and graph-based reconstruction | Python, FastAPI, Graph ML, Next.js, Neo4j |
-| **[DocExpert / THERMORA](https://github.com/neurosharma05-coder/repo_Frontend)** | Document intelligence, evidence review, and verification workflows | React, FastAPI, PostgreSQL, Redis, Docker |
-| **[NeuroLab](https://github.com/neurosharma05-coder/Neuro)** | Multimodal AI research for cognitive-health screening | Python, ML, Computer Vision |
-| **[Agent-Gaurd](https://github.com/neurosharma05-coder/Agent-Gaurd)** | Agent security and cryptographic intent verification | Python, Security Engineering |
-| **[Heatwave Early Warning API](https://github.com/neurosharma05-coder/DevX-Anubhav)** | Heat-risk screening and early-warning API | Python, FastAPI |
+| Project | Focus |
+| :--- | :--- |
+| **[TraceGraph](https://github.com/neurosharma05-coder/TraceGraph)** | Digital-forensics evidence decomposition, correlation, graph-based analysis, and investigative reconstruction. |
+| **[DocExpert / THERMORA](https://github.com/neurosharma05-coder/repo_Frontend)** | Document intelligence, OCR extraction, evidence verification, and investigation workflows. |
+| **[NeuroLab](https://github.com/neurosharma05-coder/Neuro)** | Multimodal healthcare AI combining medical-image, speech, and cognitive-signal analysis for early cognitive-health screening research. |
+| **NutriFit** | Smart nutrition platform for food recognition, dietary awareness, eating-habit analysis, and personalised nutrition guidance. |
+| **RaceOS** | Racing intelligence platform analysing track conditions, weather changes, and their impact on racing strategies. |
+| **Agent Guard** | AI-agent security system for authorised-action verification, access control, and human oversight (Agentic AI × RBAC). |
+| **[Cinder](https://github.com/neurosharma05-coder/Agent-Gaurd)** | Firmware security analysis covering suspicious-element and malware detection, vulnerability indicators, and cryptographic primitive identification. |
+| **Heatwave Early Warning** | Public-safety heat-risk assessment using WBGT, HSTI, wet-bulb temperature, heat index, and mortality analysis. |
+| **Offline Web Security Assessment** | Offline SAST/DAST-oriented web application assessment, evidence management, risk evaluation, remediation, retesting, and reporting. |
+| **Multi-Agent AI Orchestration** | Coordinated multi-agent workflows for task decomposition, tool use, and automated execution. |
+| **Chandrayaan-2 Lunar Ice Analysis** | Lunar south-pole subsurface ice detection research using Chandrayaan-2 radar data. |
+| **Turbojet Digital Twin** | Digital twin for real-time, four-stage turbojet health monitoring. |
 
+> These entries represent project areas and implementation work across my portfolio. Refer to the linked repositories and project documentation for implementation details and evaluation results.
 
-| **Offline Web Application Security Assessment Platform** | Offline web security assessment, evidence management, risk evaluation, remediation, retesting, and reporting | HTML, CSS, Vanilla JavaScript, PHP, MySQL, XAMPP |
-| **AI Agent Security & Compliance** | Verifies predefined agent tasks, flags potentially unauthorized actions, and holds them for human approval | n8n, AI agent workflows, plan-based verification, AI guardrails |
+---
 
-> Project descriptions summarize repository goals; model performance and production readiness should be evaluated from the implementation and reproducible tests.
+### ◈ Research Publications
+
+I have published **two research papers on Zenodo**, covering digital forensics and memory-efficient AI model training.
+
+**1. GNN-Based Time-Trust Knowledge Graph Framework for Digital Evidence Analysis**
+
+Research on decomposing digital evidence into entities and relationships, preserving SHA-256 chain of custody, and generating certificates aligned with **Section 63(4) of the Bharatiya Sakshya Adhiniyam, 2023**. The work documents a multi-stage analytical pipeline with seven trained models covering Hinglish chat intent, UPI mule risk, bank-statement anomalies, network anomalies, IoT intrusion, graph link scoring, and vehicle detection. Reported results are based on the accompanying notebooks.
+
+[![Zenodo](https://img.shields.io/badge/Zenodo-Read%20Paper-1C120D?style=for-the-badge&logo=zenodo&logoColor=D5A477)](https://zenodo.org/records/24435343)
+
+**2. VegaForge: Memory-Efficient Local AI Model Training**
+
+A comparative study of native CPU execution, naive bounded streaming, and VegaForge under matched workloads, memory budgets, and training settings. The experiments progress from matrix and vector kernels to out-of-core tensor operations and small vision models trained from random initialization.
+
+[![Zenodo](https://img.shields.io/badge/Zenodo-Read%20Paper-1C120D?style=for-the-badge&logo=zenodo&logoColor=D5A477)](https://zenodo.org/records/24689415)
 
 ---
 
@@ -87,64 +117,53 @@ I enjoy engineering systems where security, data, and intelligent automation mee
 ![Google Cloud](https://img.shields.io/badge/Google_Cloud-1C120D?style=for-the-badge&logo=googlecloud&logoColor=D5A477)
 ![Git](https://img.shields.io/badge/Git-1C120D?style=for-the-badge&logo=git&logoColor=D5A477)
 
-
 ---
 
 ### ◈ Technical Fundamentals
 
 **AI/ML & AI Security**
-- AI/ML fundamentals, Python-based AI development, AI agent security, AI guardrails, prompt-injection awareness, and AI/ML security
+- Applied AI/ML, computer vision, NLP, AI-agent security, AI guardrails, and prompt-injection awareness
 - Haystack, LangGraph, RAG architecture, pgvector, and BGE embeddings
 
 **Cybersecurity**
 - Information security, ethical hacking, web application security, VAPT, and security assessment
-- OWASP Top 10 and OWASP security practices
+- OWASP Top 10, threat detection, malware analysis concepts, and secure development practices
 
 **GRC & Risk Management**
-- GRC fundamentals, risk management, information security governance
-- Security policies and principles, ISO/IEC 27001, and security controls
+- GRC fundamentals, risk management, information security governance, and security controls
+- ISO/IEC 27001, NIST CSF, and security policy principles
 
 **Frameworks & Threat Modeling**
-- NIST, CWE, STRIDE, PASTA, MITRE ATT&CK
+- CWE, STRIDE, PASTA, and MITRE ATT&CK
 - Threat identification, analysis, and security-control mapping
 
 **Data Privacy**
-- Personally Identifiable Information (PII), data privacy principles, Privacy by Design
-- Data protection, secure data handling, privacy-risk awareness, GDPR, and India's DPDP framework
+- Personally Identifiable Information (PII), Privacy by Design, and data protection principles
+- GDPR, India's DPDP framework, and secure data handling
 
 **Cloud, DevOps & Software Architecture**
 - Cloud security, IAM, container security, Docker, CI/CD, and cloud infrastructure
-- Backend development, REST APIs, SOAP, WebSocket, API architecture, and client–server architecture
-- Secure software development, Jenkins, and Gitleaks
+- Backend development, REST APIs, SOAP, WebSocket, gRPC, and microservices
+- Jenkins and Gitleaks
 
 **Applied Engineering**
-- Async processing, REST/gRPC communication, microservices, and threat detection
-- OCR, Error Level Analysis (ELA), OpenCV, and security evidence workflows
+- Async processing, distributed service communication, OCR, ELA, and OpenCV
+- Digital-evidence workflows, document intelligence, and data correlation
 
 ---
 
-### ◈ Achievements
+### ◈ Achievements & Hackathons
 
 | Recognition | Result |
 | :--- | :--- |
 | **Aavishkar 5.0 (2026)** | Winner — 1st place among 150+ teams; AI-based early dementia detection |
 | **Hacknovate 7.0** | Top 60 among 1,200+ teams |
 | **WEBCRAFT 5.0** | Winner |
-| **WEBCRAFT 5.0 (2026)** | 1st Runner-up — Top 2 winner among 1,500+ teams nationally, GL Bajaj |
+| **WEBCRAFT 5.0 (2026)** | 1st Runner-up — Top 2 among 1,500+ teams nationally, GL Bajaj |
 | **AMD Slingshot (2026)** | National Top 200 among 10,000+ teams, IIIT Delhi |
 | **MLH HexaFalls (2026)** | Top 40 among 3,000+ global participants, JIS University |
 | **HAL × ISRO National-Level Hackathon (2025–26)** | Participant — aerospace-focused national hackathon at IIT Indore with ISRO |
-| **Hackathon Track Record** | 4× Hackathon Finalist |
-
----
-
-### ◈ Research
-
-**TRACE — GNN-Based Time-Trust Knowledge Graph Framework**
-
-Research direction: correlating heterogeneous digital evidence through temporal and trust-aware graph representations to support explainable investigative workflows.
-
-[![Zenodo](https://img.shields.io/badge/Zenodo-Research%20Publication-1C120D?style=for-the-badge&logo=zenodo&logoColor=D5A477)](https://doi.org/10.5281/zenodo.24435343)
+| **Overall Participation** | 12+ hackathons • 4× Hackathon Finalist |
 
 ---
 
@@ -172,6 +191,6 @@ Research direction: correlating heterogeneous digital evidence through temporal 
 
 **Build securely. Validate with evidence. Improve continuously.**
 
-<sub>Open to meaningful collaborations in cybersecurity, AI engineering, and applied research.</sub>
+<sub>Open to meaningful collaborations in cybersecurity, AI engineering, digital forensics, and applied research.</sub>
 
 </div>
