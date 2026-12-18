@@ -1,4 +1,4 @@
-🌐 **Main Portfolio:** [sgtanubhav.netlify.app](https://sgtanubhav.netlify.app/)
+**Portfolio:** [sgtanubhav.netlify.app](https://sgtanubhav.netlify.app/)
 
 <div align="center">
   <img src="https://raw.githubusercontent.com/neurosharma05-coder/neurosharma05-coder/main/assets/profile-banner-2.webp" width="100%" alt="Anubhav Sharma profile banner" />
