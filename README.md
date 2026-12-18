@@ -95,7 +95,6 @@ B.Tech (2nd Year) Computer Science and Engineering (AI) student and Cybersecurit
 
 <div align="center">
   <img height="180em" src="https://github-readme-stats.vercel.app/api?username=ianubhavsharma05&show_icons=true&theme=radical&include_all_commits=true&count_private=true&hide_border=true"/>
-  <img height="180em" src="https://github-readme-stats.vercel.app/api/top-langs/?username=ianubhavsharma05&layout=compact&langs_count=8&theme=radical&hide_border=true"/>
 </div>
 <div align="center">
   <img src="https://github-readme-streak-stats.herokuapp.com/?user=ianubhavsharma05&theme=radical&hide_border=true" alt="GitHub Streak" />
@@ -103,16 +102,10 @@ B.Tech (2nd Year) Computer Science and Engineering (AI) student and Cybersecurit
 
 ---
 
-### 🏙️ 3D Contribution City & Activity Snake
+### 📊 Contribution Graph
 
 <div align="center">
-  <!-- 3D Contribution Graph (Requires GitHub Action) -->
-  <img src="https://raw.githubusercontent.com/ianubhavsharma05/ianubhavsharma05/main/profile-3d-contrib/profile-night-view.svg" alt="3D Contribution Graph" width="100%" />
-  
-  <br/><br/>
-  
-  <!-- GitHub Snake Eating Contributions (Requires GitHub Action) -->
-  <img src="https://raw.githubusercontent.com/ianubhavsharma05/ianubhavsharma05/output/github-contribution-grid-snake-dark.svg" alt="GitHub Snake" width="100%" />
+  <img src="https://ghchart.rshah.org/3B82F6/ianubhavsharma05" width="100%" alt="GitHub contribution graph" />
 </div>
 
 ---
