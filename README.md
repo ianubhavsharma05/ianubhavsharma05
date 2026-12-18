@@ -14,7 +14,7 @@
 
 ### ◈ About
 
-B.Tech Computer Science (AI) student working across **Cybersecurity, Governance Risk & Compliance (GRC), AI engineering, and cloud-native application development**.
+B.Tech Computer Science (AI) student working across **Cybersecurity, Governance Risk & Compliance (GRC), AI engineering, and cloud-native application development**. A **4× Hackathon Finalist** with hands-on interests in threat detection, full-stack development, distributed systems, and secure AI.
 
 I enjoy engineering systems where security, data, and intelligent automation meet — from digital-evidence correlation and document intelligence to AI-driven analysis workflows.
 
@@ -22,6 +22,8 @@ I enjoy engineering systems where security, data, and intelligent automation mee
 - **AI & Data:** Applied ML, computer vision, NLP, knowledge graphs, agentic AI
 - **Engineering:** Python, FastAPI, React, Next.js, PostgreSQL, Docker
 - **Approach:** Evidence-led engineering, measurable evaluation, traceability, and human oversight
+- **Systems:** Async APIs, REST/gRPC, microservices, and distributed service communication
+- **Security engineering:** Threat detection, VAPT with OWASP ZAP, PII privacy, and secure development
 
 ---
 
@@ -34,6 +36,10 @@ I enjoy engineering systems where security, data, and intelligent automation mee
 | **[NeuroLab](https://github.com/neurosharma05-coder/Neuro)** | Multimodal AI research for cognitive-health screening | Python, ML, Computer Vision |
 | **[Agent-Gaurd](https://github.com/neurosharma05-coder/Agent-Gaurd)** | Agent security and cryptographic intent verification | Python, Security Engineering |
 | **[Heatwave Early Warning API](https://github.com/neurosharma05-coder/DevX-Anubhav)** | Heat-risk screening and early-warning API | Python, FastAPI |
+
+
+| **Offline Web Application Security Assessment Platform** | Offline web security assessment, evidence management, risk evaluation, remediation, retesting, and reporting | HTML, CSS, Vanilla JavaScript, PHP, MySQL, XAMPP |
+| **AI Agent Security & Compliance** | Verifies predefined agent tasks, flags potentially unauthorized actions, and holds them for human approval | n8n, AI agent workflows, plan-based verification, AI guardrails |
 
 > Project descriptions summarize repository goals; model performance and production readiness should be evaluated from the implementation and reproducible tests.
 
@@ -66,6 +72,40 @@ I enjoy engineering systems where security, data, and intelligent automation mee
 ![Google Cloud](https://img.shields.io/badge/Google_Cloud-11001C?style=for-the-badge&logo=googlecloud&logoColor=B388FF)
 ![Git](https://img.shields.io/badge/Git-11001C?style=for-the-badge&logo=git&logoColor=B388FF)
 
+
+---
+
+### ◈ Technical Fundamentals
+
+**AI/ML & AI Security**
+- AI/ML fundamentals, Python-based AI development, AI agent security, AI guardrails, prompt-injection awareness, and AI/ML security
+- Haystack, LangGraph, RAG architecture, pgvector, and BGE embeddings
+
+**Cybersecurity**
+- Information security, ethical hacking, web application security, VAPT, and security assessment
+- OWASP Top 10 and OWASP security practices
+
+**GRC & Risk Management**
+- GRC fundamentals, risk management, information security governance
+- Security policies and principles, ISO/IEC 27001, and security controls
+
+**Frameworks & Threat Modeling**
+- NIST, CWE, STRIDE, PASTA, MITRE ATT&CK
+- Threat identification, analysis, and security-control mapping
+
+**Data Privacy**
+- Personally Identifiable Information (PII), data privacy principles, Privacy by Design
+- Data protection, secure data handling, privacy-risk awareness, GDPR, and India's DPDP framework
+
+**Cloud, DevOps & Software Architecture**
+- Cloud security, IAM, container security, Docker, CI/CD, and cloud infrastructure
+- Backend development, REST APIs, SOAP, WebSocket, API architecture, and client–server architecture
+- Secure software development, Jenkins, and Gitleaks
+
+**Applied Engineering**
+- Async processing, REST/gRPC communication, microservices, and threat detection
+- OCR, Error Level Analysis (ELA), OpenCV, and security evidence workflows
+
 ---
 
 ### ◈ Achievements
@@ -75,7 +115,11 @@ I enjoy engineering systems where security, data, and intelligent automation mee
 | **Aavishkar 5.0 (2026)** | Winner — 1st place among 150+ teams; AI-based early dementia detection |
 | **Hacknovate 7.0** | Top 60 among 1,200+ teams |
 | **WEBCRAFT 5.0** | Winner |
-| **Hackathon Track Record** | 3× Hackathon Finalist |
+| **WEBCRAFT 5.0 (2026)** | 1st Runner-up — Top 2 winner among 1,500+ teams nationally, GL Bajaj |
+| **AMD Slingshot (2026)** | National Top 200 among 10,000+ teams, IIIT Delhi |
+| **MLH HexaFalls (2026)** | Top 40 among 3,000+ global participants, JIS University |
+| **HAL × ISRO National-Level Hackathon (2025–26)** | Participant — aerospace-focused national hackathon at IIT Indore with ISRO |
+| **Hackathon Track Record** | 4× Hackathon Finalist |
 
 ---
 
