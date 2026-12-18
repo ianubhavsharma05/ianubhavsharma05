@@ -4,6 +4,15 @@
 
 [![Typing SVG](https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=600&size=21&duration=2800&pause=900&color=B388FF&center=true&vCenter=true&width=850&lines=Cybersecurity+%26+GRC;AI+%2F+ML+Systems+Builder;Cloud+%26+Application+Security;Turning+complex+problems+into+working+systems)](https://git.io/typing-svg)
 
+<table align="center" width="95%">
+  <tr>
+    <td align="center" bgcolor="#5B2A86">
+      <b><font color="#FFFFFF">4× HACKATHON FINALIST</font></b><br/>
+      <font color="#FFFFFF">Threat Detection • Full Stack Dev • Async/REST/gRPC • Microservices<br/>Agentic AI &amp; RAG (LangGraph, pgvector, BGE) • ML-OCR/ELA/OpenCV<br/>PII Privacy • VAPT (ZAP) • Docker • CI/CD • Jenkins • Gitleaks</font>
+    </td>
+  </tr>
+</table>
+
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-Anubhav%20Sharma-11001C?style=for-the-badge&logo=linkedin&logoColor=B388FF)](https://www.linkedin.com/in/sgtanubhav)
 [![GitHub](https://img.shields.io/badge/GitHub-ianubhavsharma05-11001C?style=for-the-badge&logo=github&logoColor=B388FF)](https://github.com/ianubhavsharma05)
 [![Profile Views](https://komarev.com/ghpvc/?username=ianubhavsharma05&label=PROFILE+VIEWS&color=5B2A86&style=for-the-badge)](https://github.com/neurosharma05-coder)
